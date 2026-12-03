@@ -23,7 +23,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Reparación de Monitores en Madrid | StartMonitor®",
   description:
-    "Tu monitor no funciona y no sabes si merece la pena arreglarlo. Diagnóstico por 20€, presupuesto sin compromiso y garantía de 6 meses. Recogida en toda la Península.",
+    "Tu monitor no funciona y no sabes si merece la pena arreglarlo. Diagnóstico por 20€, presupuesto sin compromiso y garantía de 6 meses.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
